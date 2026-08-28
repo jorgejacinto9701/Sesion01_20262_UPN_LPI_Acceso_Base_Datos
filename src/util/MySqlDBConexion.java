@@ -34,9 +34,9 @@ public class MySqlDBConexion {
 			Connection salida = null;
 			try {
 				salida = DriverManager.getConnection(
-										"jdbc:mysql://localhost:3306/redsocial?serverTimezone=America/Lima",
+										"jdbc:mysql://localhost:3309/redsocial?serverTimezone=America/Lima",
 										"root",
-										"mysql");
+										"admin");
 			} catch (SQLException e) {
 				e.printStackTrace();
 			}
